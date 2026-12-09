@@ -22,6 +22,11 @@ Para fazer os exercícios, trabalhe numa cópia da pasta da aula: assim o `git p
 - [Aula 04 · Polimorfismo e abstração](poo-java/aula-04) ([página da aula](https://treina-16.izaquielqueiroz.dev/poo-java/aula-04/))
 - [Aula 05 · Interfaces e Exceptions](poo-java/aula-05) ([página da aula](https://treina-16.izaquielqueiroz.dev/poo-java/aula-05/))
 - [Aula 06 · Modelagem do projeto Full Stack](poo-java/aula-06) ([página da aula](https://treina-16.izaquielqueiroz.dev/poo-java/aula-06/))
+- [Aula Surpresa · Telas com Java Swing](poo-java/extra) ([página da aula](https://treina-16.izaquielqueiroz.dev/poo-java/extra/))
+
+## Spring Boot
+
+- [Aula 01 · Introdução, HTTP e REST](spring-boot/aula-01) ([página da aula](https://treina-16.izaquielqueiroz.dev/spring-boot/aula-01/))
 
 ---
 
